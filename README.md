@@ -267,9 +267,6 @@ Relevant implementation:
 
 - [`forecast_next_week_netcdf.py`](forecast_next_week_netcdf.py)
 
-## Notes on logs and artifacts
-
-The repository keeps only compact summary artifacts and selected figures. Large archived run logs, temporary test logs, and agent-generated context files are intentionally excluded from version control.
 
 ## Acknowledgement
 
